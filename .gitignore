@@ -29,6 +29,10 @@ models/*.json
 *.swp
 *.swo
 
+# Personal notes (not project code)
+complete_project_guide.md
+video_script.md
+
 # OS
 .DS_Store
 Thumbs.db
